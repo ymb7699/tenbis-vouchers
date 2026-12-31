@@ -1,14 +1,32 @@
-# 10bis Vouchers (unofficial)
+<div dir="rtl">
 
-An Android app that shows the balance of your 10bis supermarket vouchers and works out which ones to use at the checkout. The app itself is in Hebrew.
+# התווים שלי
 
-**[Download the latest version](https://github.com/ymb7699/tenbis-vouchers/releases/latest)** (Android 8 or newer)
+אפליקציה לאנדרואיד שמרכזת את תווי הסופר שלך מתן ביס, ומחשבת עם אילו תווים לשלם בקופה.
 
-- Sign in with the email registered at 10bis and a one-time code, usually sent by SMS.
-- Up to four accounts can be used together on one phone.
-- Shufersal vouchers are shown as a barcode.
-- Your sign-in, vouchers and codes are stored encrypted on your phone only.
-- Automatic purchase is off by default. If you turn it on and save it, the app buys real vouchers with your unused daily budget, and purchases cannot be cancelled.
-- Unofficial. Not affiliated with 10bis.
+**[להורדת הגרסה האחרונה](https://github.com/ymb7699/tenbis-vouchers/releases/latest)** (אנדרואיד 8 ומעלה, לא לאייפון)
 
-To update, install the new file over the existing app. Do not uninstall it first, or your saved data will be deleted.
+> **לפני שמתקינים:** האפליקציה אינה רשמית, אינה קשורה לתן ביס ולא אושרה על ידם. תנאי השימוש של תן ביס אוסרים גישה אוטומטית לאתר, והם רשאים לחסום חשבון. השימוש באחריותך.
+
+## התקנה
+
+1. פותחים את הקישור בטלפון, ותחת Assets לוחצים על הקובץ שמסתיים ב־`.apk`.
+2. פותחים את הקובץ שירד. אם אנדרואיד מבקש, מאשרים לדפדפן להתקין אפליקציות. אחרי ההתקנה אפשר לבטל את האישור.
+3. ייתכן שתופיע אזהרה, כי האפליקציה לא מגיעה מחנות Google. מתקינים רק קובץ שירד מהעמוד הזה.
+4. נכנסים עם המייל שרשום בתן ביס ועם הקוד החד־פעמי שמגיע, בדרך כלל ב־SMS. אין צורך בסיסמה או בפרטי אשראי.
+
+## חיוב אוטומטי (קניית תווים)
+
+כבוי עד שמפעילים אותו ושומרים. אחרי ההפעלה הוא **קונה תווים אמיתיים** מהתקציב היומי שלא נוצל, **ואי אפשר לבטל קנייה**. חיוב של כרטיס האשראי הפרטי קורה רק אם בחרת להוסיף אותו. אחרי הקנייה הראשונה כדאי לבדוק בתן ביס שהתו והסכום נכונים.
+
+## פרטיות
+
+- החיבור, התווים והקודים נשמרים מוצפנים בטלפון שלך בלבד. הם לא נשלחים למפתח.
+- האפליקציה פונה לתן ביס, ול־GitHub כדי לבדוק אם יש גרסה חדשה ואם הקנייה האוטומטית פתוחה.
+- הסרת חשבון באפליקציה מוחקת את הנתונים שלו מהטלפון.
+
+## עדכון ותקלות
+
+מתקינים גרסה חדשה מעל הקיימת. **הסרה של האפליקציה מוחקת את הנתונים השמורים בה.** אם משהו לא עובד: הגדרות, "משהו לא עובד?", העתקה, ושליחה ב"הודעה בוואטסאפ" שבתחתית המסך.
+
+</div>
